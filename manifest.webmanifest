@@ -1,0 +1,18 @@
+{
+  "name": "Steady — Driving Quality Tracker",
+  "short_name": "Steady",
+  "description": "Drive like the water stays in the glass. Tracks hard braking, rapid acceleration, and sharp turns.",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#0b1220"/>
+  <!-- glass -->
+  <path d="M40 34 L48 100 Q48 104 52 104 L76 104 Q80 104 80 100 L88 34"
+        fill="none" stroke="#c8dcff" stroke-width="5" stroke-linecap="round"/>
+  <!-- tilted water -->
+  <path d="M44 66 L85 56 L81 100 Q81 101 78 101 L50 101 Q47 101 47 99 Z" fill="#3aa6ff"/>
+  <!-- droplet -->
+  <circle cx="97" cy="44" r="5" fill="#3aa6ff"/>
+</svg>

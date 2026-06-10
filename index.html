@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1220" />
+  <title>Steady — Drive Like the Water Stays In</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="app">
+
+    <header class="topbar">
+      <h1>Steady</h1>
+      <div class="score-pill" id="scorePill">
+        <span id="scoreValue">100</span>
+        <span class="score-label">score</span>
+      </div>
+    </header>
+
+    <!-- The glass of water -->
+    <section class="glass-stage">
+      <canvas id="glassCanvas" width="360" height="420"></canvas>
+      <div class="g-readout">
+        <div class="g-item">
+          <span class="g-num" id="gLat">0.00</span>
+          <span class="g-cap">lateral g</span>
+        </div>
+        <div class="g-item">
+          <span class="g-num" id="gLon">0.00</span>
+          <span class="g-cap">accel/brake g</span>
+        </div>
+        <div class="g-item">
+          <span class="g-num" id="speed">--</span>
+          <span class="g-cap">km/h</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Event counters -->
+    <section class="events">
+      <div class="event-card" id="cardBrake">
+        <span class="event-count" id="countBrake">0</span>
+        <span class="event-name">Hard brakes</span>
+      </div>
+      <div class="event-card" id="cardAccel">
+        <span class="event-count" id="countAccel">0</span>
+        <span class="event-name">Rapid accels</span>
+      </div>
+      <div class="event-card" id="cardTurn">
+        <span class="event-count" id="countTurn">0</span>
+        <span class="event-name">Sharp turns</span>
+      </div>
+      <div class="event-card" id="cardSpill">
+        <span class="event-count" id="countSpill">0</span>
+        <span class="event-name">Spills</span>
+      </div>
+    </section>
+
+    <!-- Toast for live event feedback -->
+    <div class="toast" id="toast" hidden></div>
+
+    <!-- Controls -->
+    <section class="controls">
+      <button class="btn btn-primary" id="btnStart">Start trip</button>
+      <button class="btn btn-danger" id="btnStop" hidden>End trip</button>
+      <button class="btn btn-ghost" id="btnDemo">Demo drive</button>
+    </section>
+
+    <p class="hint" id="hint">
+      Mount your phone upright on the dash, then tap <strong>Start trip</strong>.
+      Keep the water in the glass.
+    </p>
+
+    <!-- Trip summary overlay -->
+    <div class="overlay" id="summaryOverlay" hidden>
+      <div class="summary-card">
+        <h2 id="summaryGrade">A</h2>
+        <p id="summaryHeadline">Smooth as glass.</p>
+        <ul class="summary-stats">
+          <li><span id="sumScore">100</span> final score</li>
+          <li><span id="sumDuration">0:00</span> trip time</li>
+          <li><span id="sumBrakes">0</span> hard brakes</li>
+          <li><span id="sumAccels">0</span> rapid accelerations</li>
+          <li><span id="sumTurns">0</span> sharp turns</li>
+          <li><span id="sumSpills">0</span> water spills</li>
+        </ul>
+        <button class="btn btn-primary" id="btnCloseSummary">Done</button>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="glass.js"></script>
+  <script src="motion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
